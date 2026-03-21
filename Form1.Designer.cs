@@ -44,12 +44,11 @@ namespace ApplicationWord12
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Arial", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(62, 34);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(83, 42);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(243, 32);
+            this.label1.Size = new System.Drawing.Size(285, 38);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Application Word";
+            this.label1.Text = "Word Application";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // btnreg
@@ -57,23 +56,24 @@ namespace ApplicationWord12
             this.btnreg.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnreg.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(134)))), ((int)(((byte)(255)))));
             this.btnreg.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnreg.Location = new System.Drawing.Point(913, 34);
-            this.btnreg.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnreg.Location = new System.Drawing.Point(1217, 42);
+            this.btnreg.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnreg.Name = "btnreg";
-            this.btnreg.Size = new System.Drawing.Size(150, 39);
+            this.btnreg.Size = new System.Drawing.Size(200, 48);
             this.btnreg.TabIndex = 1;
             this.btnreg.Text = "Đăng ký";
             this.btnreg.UseVisualStyleBackColor = false;
+            this.btnreg.Click += new System.EventHandler(this.btnreg_Click_1);
             // 
             // btnlogin
             // 
             this.btnlogin.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnlogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(134)))), ((int)(((byte)(255)))));
             this.btnlogin.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnlogin.Location = new System.Drawing.Point(749, 33);
-            this.btnlogin.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnlogin.Location = new System.Drawing.Point(999, 41);
+            this.btnlogin.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnlogin.Name = "btnlogin";
-            this.btnlogin.Size = new System.Drawing.Size(150, 39);
+            this.btnlogin.Size = new System.Drawing.Size(200, 48);
             this.btnlogin.TabIndex = 2;
             this.btnlogin.Text = "Đăng Nhập";
             this.btnlogin.UseVisualStyleBackColor = false;
@@ -83,10 +83,9 @@ namespace ApplicationWord12
             // 
             this.label2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.label2.Font = new System.Drawing.Font("Arial", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(172, 166);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Location = new System.Drawing.Point(229, 204);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(772, 198);
+            this.label2.Size = new System.Drawing.Size(1029, 244);
             this.label2.TabIndex = 3;
             this.label2.Text = "Chào bạn! Bạn đang mất quá nhiều thời gian cho việc soạn thảo văn bản? Hãy trải n" +
     "ghiệm ngay Applycation Word - giải pháp thông minh giúp tạo lập văn bản chỉ tron" +
@@ -97,9 +96,10 @@ namespace ApplicationWord12
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(25, 34);
+            this.pictureBox1.Location = new System.Drawing.Point(33, 42);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(32, 32);
+            this.pictureBox1.Size = new System.Drawing.Size(43, 39);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
@@ -114,19 +114,20 @@ namespace ApplicationWord12
             this.panel1.Controls.Add(this.btnlogin);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1088, 100);
+            this.panel1.Size = new System.Drawing.Size(1451, 123);
             this.panel1.TabIndex = 5;
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(226)))), ((int)(((byte)(230)))));
-            this.ClientSize = new System.Drawing.Size(1088, 650);
+            this.ClientSize = new System.Drawing.Size(1451, 800);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.label2);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Home";

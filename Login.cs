@@ -36,5 +36,19 @@ namespace ApplicationWord12
         {
 
         }
+
+        private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Reg r = new Reg();
+            r.Show();
+            this.Hide();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Main m = new Main();
+            m.Show();
+            this.Hide();
+        }
     }
 }

@@ -38,5 +38,19 @@ namespace ApplicationWord12
             f.Show();
             this.Hide();
         }
+
+        private void btnreg_Click(object sender, EventArgs e)
+        {
+            Reg r = new Reg();
+            r.Show();
+            this.Hide();
+        }
+
+        private void btnreg_Click_1(object sender, EventArgs e)
+        {
+            Reg r = new Reg();
+            r.Show();
+            this.Hide();
+        }
     }
 }
